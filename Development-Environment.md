@@ -6,7 +6,6 @@
 Successful installation
 
 `running install
-
 running build
 running build_py
 running install_lib
